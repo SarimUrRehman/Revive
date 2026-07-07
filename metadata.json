@@ -1,0 +1,6 @@
+{
+  "name": "Revive Dermatology Clinic",
+  "description": "Premium online booking and services catalog for Revive Dermatology & Skin Care Clinic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
